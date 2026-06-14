@@ -1,0 +1,20 @@
+# Raw/original Webflow files
+raw_*.html
+partners/*/raw.html
+
+# PowerShell scripts (dev tools only)
+serve.ps1
+extract-partners.ps1
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build scripts keep in repo (they're useful)
+# build-partners.ps1 - KEEP
+# partners.json - KEEP
+
+# Download/fix scripts (one-time use)
+download_assets.ps1
+fix_paths.ps1

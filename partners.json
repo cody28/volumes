@@ -1,0 +1,988 @@
+﻿{
+    "partners":  [
+                     {
+                         "slug":  "altheal1",
+                         "name":  "AltheaL1",
+                         "icon":  "altheal1.svg",
+                         "validator_address":  "altheavaloper18ejq4qvrjxt53l2k8wj6ngtuxzxvd9jr2rj4f0",
+                         "explorer_url":  "https://althea.explorers.guru/validator/altheavaloper18ejq4qvrjxt53l2k8wj6ngtuxzxvd9jr2rj4f0",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://www.althea.net/",
+                                           "label":  "althea.net"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/AltheaNetwork",
+                                           "label":  "AltheaNetwork"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/hHx7HxcycF",
+                                           "label":  "Discord/hHx7HxcycF"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "arcium",
+                         "name":  "Arcium",
+                         "icon":  "arcium.png",
+                         "validator_address":  "",
+                         "explorer_url":  "",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://arcium.com/",
+                                           "label":  "arcium.com"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/ArciumHQ",
+                                           "label":  "ArciumHQ"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/arcium",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "autonity",
+                         "name":  "Autonity",
+                         "icon":  "autonity.png",
+                         "validator_address":  "0x37c7DC11812E11Fab9127C8746a4d576F5AB5280",
+                         "explorer_url":  "https://stakeflow.io/autonity/validators/0x37c7DC11812E11Fab9127C8746a4d576F5AB5280",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://www.autonity.org/",
+                                           "label":  "autonity.org"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/autonity_",
+                                           "label":  "autonity_"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/autonity",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "autonity-permanent-testnet",
+                         "name":  "Autonity Permanent Testnet",
+                         "icon":  "autonity-testnet.svg",
+                         "validator_address":  "0xA1D0b6c927EB0C4aD6c473A127AA7516283C80d1",
+                         "explorer_url":  "https://stakeflow.io/autonity-bakerloo/validators/0xA1D0b6c927EB0C4aD6c473A127AA7516283C80d1",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://www.autonity.org/",
+                                           "label":  "autonity.org"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/autonity_",
+                                           "label":  "autonity_"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/autonity",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "axone",
+                         "name":  "Axone",
+                         "icon":  "axone.png",
+                         "validator_address":  "axonevaloper1z5mkrk9ry4ruj8za4u9le8xrxs3npzxh7dz5na",
+                         "explorer_url":  "https://explorer.nodestake.org/axone/account/axone1z5mkrk9ry4ruj8za4u9le8xrxs3npzxhwcwxfl",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://axone.xyz/",
+                                           "label":  "axone.xyz"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/axonexyz",
+                                           "label":  "axonexyz"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/axone",
+                                           "label":  "Discord/axone"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "chainflip",
+                         "name":  "Chainflip",
+                         "icon":  "chainflip.svg",
+                         "validator_address":  "cFKUXGPmEEtLqFkBKnmC2gT7f6V3nE9Nd3wyojMzqpubndA4Y",
+                         "explorer_url":  "https://scan.perseverance.chainflip.io/validators/cFKUXGPmEEtLqFkBKnmC2gT7f6V3nE9Nd3wyojMzqpubndA4Y",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://chainflip.io/",
+                                           "label":  "chainflip.io"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/Chainflip",
+                                           "label":  "Chainflip"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/chainflip-community",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "composable",
+                         "name":  "Composable",
+                         "icon":  "composable.svg",
+                         "validator_address":  "picavaloper17r87nugyy4qevl4s355vd6exls8w3lcxtmz4aw",
+                         "explorer_url":  "https://explorer.stavr.tech/Composable-Mainnet/staking/picavaloper17r87nugyy4qevl4s355vd6exls8w3lcxtmz4aw",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://composable.finance/",
+                                           "label":  "composable.finance"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/ComposableFin",
+                                           "label":  "ComposableFin"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/composable",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "dill",
+                         "name":  "Dill",
+                         "icon":  "dill.png",
+                         "validator_address":  "0x4fC7559C3F181a2dbe3Ef838e469a333F282C5E6",
+                         "explorer_url":  "https://alps.dill.xyz/validators?pubkey=0xb98d8766ab2329eba8f29f251b827228c1ffd4e7eb7f5f3870c8530e067c653980202954fd937c765074f94454cc7914",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://dill.xyz/",
+                                           "label":  "dill.xyz"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://x.com/dill_xyz_",
+                                           "label":  "dill_xyz_"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/dill",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "dora",
+                         "name":  "Dora Factory",
+                         "icon":  "dora.png",
+                         "validator_address":  "doravaloper1krzfz3tm8pjjhul66q8sxsslnwkvkyew9n7fwk",
+                         "explorer_url":  "https://vota-explorer.dorafactory.org/doravota/staking/doravaloper1krzfz3tm8pjjhul66q8sxsslnwkvkyew9n7fwk",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://dorafactory.org/",
+                                           "label":  "dorafactory.org"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://x.com/DoraFactory",
+                                           "label":  "DoraFactory"
+                                       },
+                                       {
+                                           "type":  "website",
+                                           "url":  "#",
+                                           "label":  ""
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "dora-testnet",
+                         "name":  "Dora Vota Testnet",
+                         "icon":  "dora.png",
+                         "validator_address":  "doravaloper1mxzjdyqpglsdnhxm5nknmj0m68fh4q85mugx0q",
+                         "explorer_url":  "https://testnet.itrocket.net/dora/staking/doravaloper1mxzjdyqpglsdnhxm5nknmj0m68fh4q85mugx0q",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://dorafactory.org/",
+                                           "label":  "dorafactory.org"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://x.com/DoraFactory",
+                                           "label":  "DoraFactory"
+                                       },
+                                       {
+                                           "type":  "website",
+                                           "url":  "#",
+                                           "label":  ""
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "dymension",
+                         "name":  "Dymension",
+                         "icon":  "dymension.png",
+                         "validator_address":  "dymvaloper1c6a450pee6xhvpuq8pyuf4ft4d8xd5ckxt89e3",
+                         "explorer_url":  "https://dymension.explorers.guru/validator/dymvaloper1c6a450pee6xhvpuq8pyuf4ft4d8xd5ckxt89e3",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://dymension.xyz/",
+                                           "label":  "dymension.xyz"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/dymension",
+                                           "label":  "dymension"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/dymension",
+                                           "label":  "Discord/dymension"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "everclear",
+                         "name":  "Everclear",
+                         "icon":  "everclear.png",
+                         "validator_address":  "",
+                         "explorer_url":  "",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://www.everclear.org/",
+                                           "label":  "everclear.org"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://x.com/EverclearOrg",
+                                           "label":  "EverclearOrg"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/everclear",
+                                           "label":  "Discord/everclear"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "fairblock",
+                         "name":  "Fairblock",
+                         "icon":  "fairblock.svg",
+                         "validator_address":  "fairyvaloper172hmjq6q90znfs502vz4xk7qfsf58wvxsmplta",
+                         "explorer_url":  "https://testnet.fairblock.explorers.guru/validator/fairyvaloper172hmjq6q90znfs502vz4xk7qfsf58wvxsmplta",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://www.fairblock.network/",
+                                           "label":  "fairblock.network"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/0xfairblock",
+                                           "label":  "0xfairblock"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/jhNBCCAMPK",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "forta",
+                         "name":  "Forta",
+                         "icon":  "forta.svg",
+                         "validator_address":  "0x23c535Dbf07E6504e718d42827CF44C473d4673e",
+                         "explorer_url":  "https://app.forta.network/profile/0x23c535Dbf07E6504e718d42827CF44C473d4673e",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://forta.org/",
+                                           "label":  "forta.org"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/FortaNetwork",
+                                           "label":  "FortaNetwork"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/KACdTEutQq",
+                                           "label":  "Discord/KACdTEutQq"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "galactica",
+                         "name":  "Galactica",
+                         "icon":  "galactica.svg",
+                         "validator_address":  "galavaloper14rpgvmq0lpwta872g27qqtyk9q8rlclflq0pnm",
+                         "explorer_url":  "https://explorer.stavr.tech/Galactica-Testnet/staking/galavaloper14rpgvmq0lpwta872g27qqtyk9q8rlclflq0pnm",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://galactica.com/",
+                                           "label":  "galactica.com"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/GalacticaNet",
+                                           "label":  "GalacticaNet"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/galactica",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "gitopia",
+                         "name":  "Gitopia",
+                         "icon":  "gitopia.svg",
+                         "validator_address":  "gitopiavaloper1xfr4fc468tzqf9mh96ramcjznllxknv445w70j",
+                         "explorer_url":  "https://explorer.stavr.tech/Gitopia-M/staking/gitopiavaloper1xfr4fc468tzqf9mh96ramcjznllxknv445w70j",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://gitopia.com/",
+                                           "label":  "gitopia.com"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/gitopiaDAO",
+                                           "label":  "gitopiaDAO"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/aqsKW3hUHD",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "gnosis-shutter---keypers",
+                         "name":  "Gnosis/Shutter - Keypers",
+                         "icon":  "shutter.png",
+                         "validator_address":  "",
+                         "explorer_url":  "https://explorer.shutter.network/",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://shutter.network/",
+                                           "label":  "shutter.network"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/ShutterNetwork",
+                                           "label":  "ShutterNetwork"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/Fx7m5cUcua",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "hypersign",
+                         "name":  "Hypersign",
+                         "icon":  "hypersign.svg",
+                         "validator_address":  "hidvaloper1xr6veg7xhy3vwhkszhqarggm70fq0k04tkvrcd",
+                         "explorer_url":  "https://explorer.stavr.tech/HyperSign/staking/hidvaloper1xr6veg7xhy3vwhkszhqarggm70fq0k04tkvrcd",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://hypersign.id/",
+                                           "label":  "hypersign.id"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/hypersignchain",
+                                           "label":  "hypersignchain"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/ZayHvVGj3n",
+                                           "label":  "Discord/ZayHvVGj3n"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "ika",
+                         "name":  "Ika",
+                         "icon":  "ika.png",
+                         "validator_address":  "0x76e2269589c3926f51849841969c91475853d505761453cd6b529313d6892261",
+                         "explorer_url":  "https://ikascan.io/mainnet/operator/0x76e2269589c3926f51849841969c91475853d505761453cd6b529313d6892261",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://ika.xyz/",
+                                           "label":  "ika.xyz"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://x.com/ikadotxyz",
+                                           "label":  "ikadotxyz"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/ikadotxyz",
+                                           "label":  "Discord/ikadotxyz"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "ika-permanent-testnet",
+                         "name":  "Ika Permanent Testnet",
+                         "icon":  "ika.png",
+                         "validator_address":  "0xb94982567936929972aa34109a07328a964ea25f1f56799e94104a5d7b126327",
+                         "explorer_url":  "https://ikascan.io/testnet/operator/0xb94982567936929972aa34109a07328a964ea25f1f56799e94104a5d7b126327",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://ika.xyz/",
+                                           "label":  "ika.xyz"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://x.com/ikadotxyz",
+                                           "label":  "ikadotxyz"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/ikadotxyz",
+                                           "label":  "Discord/ikadotxyz"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "imua",
+                         "name":  "Imua",
+                         "icon":  "imua.png",
+                         "validator_address":  "0x80627081932B768D9978F58B06F930aaD6A642Ac",
+                         "explorer_url":  "https://exoscan.org/",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://www.imua.xyz/",
+                                           "label":  "imua.xyz"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://x.com/imua",
+                                           "label":  "imua"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/imua",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "jackal",
+                         "name":  "Jackal",
+                         "icon":  "jackal.svg",
+                         "validator_address":  "jklvaloper1j0t0vsvw2c24d4l5u6afxnvz9k30m70uztxv8w",
+                         "explorer_url":  "https://explorer.stavr.tech/Jackal/staking/jklvaloper1j0t0vsvw2c24d4l5u6afxnvz9k30m70uztxv8w",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "http://jackalprotocol.com/",
+                                           "label":  "jackalprotocol.com"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/Jackal_Protocol",
+                                           "label":  "Jackal_Protocol"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/5GKym3p6rj",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "kyve",
+                         "name":  "KYVE",
+                         "icon":  "kyve.svg",
+                         "validator_address":  "kyvevaloper1k2ndmgtaqx3uch59ujcfa6rj4jud88hu8dd8xx",
+                         "explorer_url":  "https://explorer.stavr.tech/Kyve/staking/kyvevaloper1k2ndmgtaqx3uch59ujcfa6rj4jud88hu8dd8xx",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://www.kyve.network/",
+                                           "label":  "kyve.network"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/KYVENetwork",
+                                           "label":  "KYVENetwork"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/PATvZvEmxF",
+                                           "label":  "Discord/PATvZvEmxF"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "lava",
+                         "name":  "Lava",
+                         "icon":  "lava.svg",
+                         "validator_address":  "lava@valoper1szu3ehjnwrxdcr55xk53lj86l7kl4vshxz3wvq",
+                         "explorer_url":  "https://explorer.stavr.tech/Lava-Testnet/staking/lava@valoper1szu3ehjnwrxdcr55xk53lj86l7kl4vshxz3wvq",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://www.lavanet.xyz/",
+                                           "label":  "lavanet.xyz"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/lavanetxyz",
+                                           "label":  "lavanetxyz"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/Tbk5NxTCdA",
+                                           "label":  "Discord/Tbk5NxTCdA"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "lido",
+                         "name":  "Lido",
+                         "icon":  "lido.svg",
+                         "validator_address":  "d/d6qujIJVk/charon-overview?orgId=1\u0026amp;refresh=1m",
+                         "explorer_url":  "http://65.109.117.219:3000/d/d6qujIJVk/charon-overview?orgId=1\u0026amp;refresh=1m",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://lido.fi/",
+                                           "label":  "lido.fi"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/LidoFinance",
+                                           "label":  "LidoFinance"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/lido",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "mantra",
+                         "name":  "Mantra",
+                         "icon":  "mantra.svg",
+                         "validator_address":  "mantravaloper1s44fxdn3ze6xjja36glcapw8cuttkufgu5kn6d",
+                         "explorer_url":  "https://explorer.stavr.tech/MANTRA-Hongbai/staking/mantravaloper1s44fxdn3ze6xjja36glcapw8cuttkufgu5kn6d",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://www.mantrachain.io/",
+                                           "label":  "mantrachain.io"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/MANTRA_Chain",
+                                           "label":  "MANTRA_Chain"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/gfks4TwAJV",
+                                           "label":  "Discord/gfks4TwAJV"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "namada",
+                         "name":  "Namada",
+                         "icon":  "namada.svg",
+                         "validator_address":  "",
+                         "explorer_url":  "",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://namada.net/",
+                                           "label":  "namada.net"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/namada",
+                                           "label":  "namada"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/namada",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "obol",
+                         "name":  "Obol",
+                         "icon":  "obol.svg",
+                         "validator_address":  "",
+                         "explorer_url":  "",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://obol.tech/",
+                                           "label":  "obol.tech"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/ObolNetwork",
+                                           "label":  "ObolNetwork"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/n6ebKsX46w",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "ojo",
+                         "name":  "ojo",
+                         "icon":  "ojo.png",
+                         "validator_address":  "ojovaloper19x966mqu6x6fp8gyacu7u7067m00zz9vgv099j",
+                         "explorer_url":  "https://explorer.stavr.tech/Ojo-Devnet/staking/ojovaloper19x966mqu6x6fp8gyacu7u7067m00zz9vgv099j",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://ojo.network/",
+                                           "label":  "ojo.network"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://x.com/ojo_network",
+                                           "label":  "ojo_network"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/4DwPGFtVb6",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "pipe-network",
+                         "name":  "Pipe Network",
+                         "icon":  "pipe.png",
+                         "validator_address":  "",
+                         "explorer_url":  "",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://pipe.network/",
+                                           "label":  "pipe.network"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://x.com/pipenetwork",
+                                           "label":  "pipenetwork"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/e4YNnt5y4r",
+                                           "label":  "Discord/e4YNnt5y4r"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "prysm",
+                         "name":  "PRYSM",
+                         "icon":  "prysm.png",
+                         "validator_address":  "prysmvaloper1qc03h93s6jm3hnmqcdf7a4vk0r8w54c5m3a20a",
+                         "explorer_url":  "https://explorer.stavr.tech/Prysm-Testnet/staking/prysmvaloper1qc03h93s6jm3hnmqcdf7a4vk0r8w54c5m3a20a",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "http://prysm.network/",
+                                           "label":  "prysm.network"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/PrysmNetwork",
+                                           "label":  "PrysmNetwork"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/prysmnetwork",
+                                           "label":  "Discord/prysmnetwork"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "realio",
+                         "name":  "Realio",
+                         "icon":  "realio.svg",
+                         "validator_address":  "realiovaloper1uxj7ghl8xywks8rq6kw68lw9s5kn9dz2sre92w",
+                         "explorer_url":  "https://mainnet.itrocket.net/realio/staking/realiovaloper1uxj7ghl8xywks8rq6kw68lw9s5kn9dz2sre92w",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://realio.network/",
+                                           "label":  "realio.network"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/realio_network",
+                                           "label":  "realio_network"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/Nv9EUbRnKb",
+                                           "label":  "Discord/Nv9EUbRnKb"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "side",
+                         "name":  "Side Protocol",
+                         "icon":  "side.png",
+                         "validator_address":  "sidevaloper1qq0pzqssq5d3qxgyzc9sc9qgrugsypg2rsy3g8glqcppx9q5zcyqxuwsd69",
+                         "explorer_url":  "https://explorer.stavr.tech/Side-Mainnet/staking/sidevaloper1qq0pzqssq5d3qxgyzc9sc9qgrugsypg2rsy3g8glqcppx9q5zcyqxuwsd69",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://side.one/",
+                                           "label":  "side.one"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://x.com/SideProtocol",
+                                           "label":  "SideProtocol"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/sideprotocol",
+                                           "label":  "Discord/sideprotocol"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "story",
+                         "name":  "Story",
+                         "icon":  "story.png",
+                         "validator_address":  "storyvaloper1cl053p58tzhwee5s9w4jmwervjrvar524tn4nr",
+                         "explorer_url":  "https://aeneid.storyscan.app/validators/storyvaloper1cl053p58tzhwee5s9w4jmwervjrvar524tn4nr",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://www.storyprotocol.xyz/",
+                                           "label":  "storyprotocol.xyz"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/StoryProtocol",
+                                           "label":  "StoryProtocol"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/storyprotocol",
+                                           "label":  "Discord/storyprotocol"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "tangle",
+                         "name":  "Tangle",
+                         "icon":  "tangle.svg",
+                         "validator_address":  "rpc=wss%3A%2F%2Frpc.tangle.tools#/staking",
+                         "explorer_url":  "https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Frpc.tangle.tools#/staking",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://www.tangle.tools/",
+                                           "label":  "tangle.tools"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/tangle_network",
+                                           "label":  "tangle_network"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.com/invite/cv8EfJu3Tn",
+                                           "label":  "Discord/invite"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "taraxa",
+                         "name":  "Taraxa",
+                         "icon":  "taraxa.svg",
+                         "validator_address":  "0x795ade30ab90c597fe8786206ad61e3e9ab55023",
+                         "explorer_url":  "https://testnet.explorer.taraxa.io/address/0x795ade30ab90c597fe8786206ad61e3e9ab55023",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://www.taraxa.io/",
+                                           "label":  "taraxa.io"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/taraxa_project",
+                                           "label":  "taraxa_project"
+                                       },
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://www.taraxa.io/discord",
+                                           "label":  "taraxa.io"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "tellor",
+                         "name":  "Tellor",
+                         "icon":  "tellor.png",
+                         "validator_address":  "tellorvaloper1flf6x9hvq4qejl5yt4clftk7eu9lmvsm594epn",
+                         "explorer_url":  "https://testnet.itrocket.net/tellor/staking/tellorvaloper1flf6x9hvq4qejl5yt4clftk7eu9lmvsm594epn",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://tellor.io/",
+                                           "label":  "tellor.io"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/WeAreTellor",
+                                           "label":  "WeAreTellor"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/n7drGjh",
+                                           "label":  "Discord/n7drGjh"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "thepower",
+                         "name":  "Thepower",
+                         "icon":  "thepower.svg",
+                         "validator_address":  "AA100001723020095862",
+                         "explorer_url":  "https://t.me/thepowerio_bot",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://thepower.io/",
+                                           "label":  "thepower.io"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/thepowerio",
+                                           "label":  "thepowerio"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/P6fxM4CCkb",
+                                           "label":  "Discord/P6fxM4CCkb"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "union",
+                         "name":  "Union",
+                         "icon":  "union.svg",
+                         "validator_address":  "unionvaloper1z9pzw4nphjqjjsk093c4kdlj27vc4363khjx72",
+                         "explorer_url":  "https://testnet.union.explorers.guru/validator/unionvaloper1z9pzw4nphjqjjsk093c4kdlj27vc4363khjx72",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://union.build/",
+                                           "label":  "union.build"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/union_build",
+                                           "label":  "union_build"
+                                       },
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://discord.union.build/",
+                                           "label":  "discord.union.build"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "uptick",
+                         "name":  "Uptick",
+                         "icon":  "uptick.svg",
+                         "validator_address":  "uptickvaloper164r3p457uh3m36khl4tncu3guyuwvr7nlh2s3a",
+                         "explorer_url":  "https://explorer.stavr.tech/Uptick-Mainnet/staking/uptickvaloper164r3p457uh3m36khl4tncu3guyuwvr7nlh2s3a",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "http://uptick.network/",
+                                           "label":  "uptick.network"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/uptickproject",
+                                           "label":  "uptickproject"
+                                       },
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://t.co/s6d0U2vZWB",
+                                           "label":  "t.co"
+                                       }
+                                   ]
+                     },
+                     {
+                         "slug":  "warden-protocol",
+                         "name":  "Warden Protocol Permanent Testnet",
+                         "icon":  "warden.png",
+                         "validator_address":  "wardenvaloper1znjqrxesu70qncz6uzyz458hk78j92hh840r9x",
+                         "explorer_url":  "https://testnet.itrocket.net/warden/staking/wardenvaloper1znjqrxesu70qncz6uzyz458hk78j92hh840r9x",
+                         "links":  [
+                                       {
+                                           "type":  "website",
+                                           "url":  "https://wardenprotocol.org/",
+                                           "label":  "wardenprotocol.org"
+                                       },
+                                       {
+                                           "type":  "twitter",
+                                           "url":  "https://twitter.com/wardenprotocol",
+                                           "label":  "wardenprotocol"
+                                       },
+                                       {
+                                           "type":  "discord",
+                                           "url":  "https://discord.gg/wardenprotocol",
+                                           "label":  "Discord/wardenprotocol"
+                                       }
+                                   ]
+                     }
+                 ]
+}
